@@ -1,4 +1,4 @@
-# RAG-PDFs-Assistant
+# LOCAL-RAG-PDFs-Assistant
 Download and install Ollama from https://ollama.ai
 Open a terminal and run:
 ollama run qwen3-coder:480b-cloud
